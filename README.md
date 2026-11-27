@@ -4,9 +4,9 @@
 **Live Site:** [jmyteves.github.io](https://jmyteves.github.io)
 
 Personal website showcasing my research in cell and molecular biology, career journey across four countries, and my projects. 
-## 🧬 About
+## About
 
-I'm a cell and molecular biologist currently working as a Visiting Postdoctoral Researcher at IDIBELL (Barcelona), studying endometrial regeneration and cellular identity. This website serves as my professional portfolio and research hub.
+I'm a cell and molecular biologist currently working as a Visiting Postdoctoral Researcher at IDIBELL (Barcelona) and at the Novo Nordisk Center for Stem Cell Medicine (reNEW) at the University of Copenhagen, studying endometrial regeneration and cellular identity. This website serves as my professional portfolio and research hub.
 
 ### Research Interests
 - **Chromatin Biology** - How cells encode identity
@@ -15,7 +15,7 @@ I'm a cell and molecular biologist currently working as a Visiting Postdoctoral 
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **HTML5** - Semantic, accessible markup
 - **CSS3** - Custom styling with CSS variables for theming
@@ -25,7 +25,7 @@ I'm a cell and molecular biologist currently working as a Visiting Postdoctoral 
 
 ---
 
-## 📁 Structure
+## 📁Structure
 
 ```
 ├── index.html              # Main website file
@@ -34,30 +34,8 @@ I'm a cell and molecular biologist currently working as a Visiting Postdoctoral 
 └── README.md              # This file
 ```
 
----
 
-## 🚀 Features
-
-- ✅ **Fully Responsive** - Mobile, tablet, and desktop optimized
-- ✅ **SEO Optimized** - Meta tags, structured data, sitemap
-- ✅ **Fast Loading** - Optimized images, minimal dependencies
-- ✅ **Accessible** - Semantic HTML, proper ARIA labels
-- ✅ **Image Lightbox** - Click-to-enlarge for all images
-- ✅ **Smooth Scrolling** - Animated navigation between sections
-
----
-
-## 📈 SEO & Analytics
-
-- ✅ Google Search Console verified
-- ✅ Sitemap submitted
-- ✅ Schema.org structured data for research profiles
-- ✅ Open Graph tags for social sharing
-- ✅ Optimized meta descriptions and keywords
-
----
-
-## 📧 Contact
+## Contact
 
 **Email:** jmyteves@gmail.com; jteves@idibell.cat; joji.teves@sund.ku.dk
 **Location:** Copenhagen, Denmark and Barcelona, Spain  
@@ -73,4 +51,4 @@ Content on this website is copyrighted. Code structure may be used as reference 
 
 ---
 
-**Last Updated:** May 2026
+**Last Updated:** Nov 2026
