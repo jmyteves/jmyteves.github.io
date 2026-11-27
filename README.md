@@ -15,26 +15,6 @@ I'm a cell and molecular biologist currently working as a Visiting Postdoctoral 
 
 ---
 
-##  Tech Stack
-
-- **HTML5** - Semantic, accessible markup
-- **CSS3** - Custom styling with CSS variables for theming
-- **Vanilla JavaScript** - Scroll animations, lightbox functionality
-- **GitHub Pages** - Free hosting and deployment
-- **Google Fonts** - Cormorant Garamond, DM Mono, Bebas Neue
-
----
-
-## 📁Structure
-
-```
-├── index.html              # Main website file
-├── sitemap.xml            # SEO sitemap for Google
-├── *.jpg/*.png            # Images (achievements, about section)
-└── README.md              # This file
-```
-
-
 ## Contact
 
 **Email:** jmyteves@gmail.com; jteves@idibell.cat; joji.teves@sund.ku.dk
